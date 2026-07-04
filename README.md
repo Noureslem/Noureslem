@@ -1,17 +1,17 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=140&section=header&text=&animation=fadeIn)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=960&lines=Nour+%7C+ESPRIT+Engineering+Student;Software+Engineering+%26+Web+Development;Networking+%26+Data+Science%2FML;Always+Building%2C+Always+Learning)](https://github.com/YOUR_USERNAME)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=960&lines=Nour+%7C+ESPRIT+Engineering+Student;Software+Engineering+%26+Web+Development;Networking+%26+Data+Science%2FML;Always+Building%2C+Always+Learning)](https://github.com/Noureslem)
 
 [![Student](https://img.shields.io/badge/B.Tech-ESPRIT-7C3AED?style=flat-square&logo=graduation-cap&logoColor=white)](#)
 [![Location](https://img.shields.io/badge/Location-Tunis%2C_Tunisia-63666F?style=flat-square&logo=googlemaps&logoColor=white)](#)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-A78BFA?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
-[![Email](https://img.shields.io/badge/Email-Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your_email@example.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nour-eslem-khediri-22932a291/)
+[![Email](https://img.shields.io/badge/Email-Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nourkhediri516@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Noureslem)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=7C3AED&style=flat-square&label=Profile+Views)](#)
-[![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=flat-square&color=6366F1&label=Followers)](#)
-[![Stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=flat-square&color=A78BFA&label=Stars)](#)
+[![Profile Views](https://komarev.com/ghpvc/?username=Noureslem&color=7C3AED&style=flat-square&label=Profile+Views)](#)
+[![Followers](https://img.shields.io/github/followers/Noureslem?style=flat-square&color=6366F1&label=Followers)](#)
+[![Stars](https://img.shields.io/github/stars/Noureslem?style=flat-square&color=A78BFA&label=Stars)](#)
 
 ---
 
@@ -68,7 +68,7 @@ I like turning dense technical material into clear, well-structured, visual expl
 |---|---|
 | **Stack** | Symfony · MySQL · Twig |
 | **Scope** | e.g. CRUD app, auth, X entities |
-| **Repository** | [github.com/YOUR_USERNAME/project-one](https://github.com/YOUR_USERNAME/project-one) |
+| **Repository** | [github.com/Noureslem/project-one](https://github.com/Noureslem/project-one) |
 
 **Project Two — Short Descriptive Title**
 
@@ -78,7 +78,7 @@ I like turning dense technical material into clear, well-structured, visual expl
 |---|---|
 | **Stack** | React · Node.js · PostgreSQL |
 | **Scope** | e.g. dashboard, data visualization |
-| **Repository** | [github.com/YOUR_USERNAME/project-two](https://github.com/YOUR_USERNAME/project-two) |
+| **Repository** | [github.com/Noureslem/project-two](https://github.com/Noureslem/project-two) |
 
 **Project Three — Short Descriptive Title**
 
@@ -88,7 +88,7 @@ I like turning dense technical material into clear, well-structured, visual expl
 |---|---|
 | **Stack** | Python · scikit-learn · Pandas |
 | **Scope** | e.g. classification model, notebook analysis |
-| **Repository** | [github.com/YOUR_USERNAME/project-three](https://github.com/YOUR_USERNAME/project-three) |
+| **Repository** | [github.com/Noureslem/project-three](https://github.com/Noureslem/project-three) |
 
 ---
 
@@ -115,35 +115,35 @@ Studying across Software Engineering (Génie Logiciel), Web Development, Network
 
 ## Certifications
 
-[![Certification 1](https://img.shields.io/badge/Certification-Name-7C3AED?style=flat-square&logo=example&logoColor=white)](#)
-[![Certification 2](https://img.shields.io/badge/Certification-Name-A78BFA?style=flat-square&logo=example&logoColor=white)](#)
+[![Udemy Certificate](https://img.shields.io/badge/Udemy-Certificate_1-7C3AED?style=flat-square&logo=udemy&logoColor=white)](https://www.udemy.com/certificate/UC-9ff6473f-de23-4350-90a9-4b28658fce6b/)
+[![Udemy Certificate](https://img.shields.io/badge/Udemy-Certificate_2-A78BFA?style=flat-square&logo=udemy&logoColor=white)](https://www.udemy.com/certificate/UC-08ce6e8a-8e0a-4078-93c3-6868c373e2a0/)
 
 ---
 
 ## GitHub Analytics
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&border_radius=10&hide_border=false&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&border_radius=10&hide_border=false)
+![](https://github-readme-stats.vercel.app/api?username=Noureslem&show_icons=true&theme=tokyonight&border_radius=10&hide_border=false&include_all_commits=true&count_private=true)
+![](https://github-readme-streak-stats.herokuapp.com/?user=Noureslem&theme=tokyonight&border_radius=10&hide_border=false)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=false&langs_count=8)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Noureslem&layout=compact&theme=tokyonight&hide_border=false&langs_count=8)
 
 ---
 
 ## GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&margin-w=12&row=2&column=4)
+![](https://github-profile-trophy.vercel.app/?username=Noureslem&theme=tokyonight&no-frame=true&margin-w=12&row=2&column=4)
 
 ---
 
 ## Contribution Activity
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true)
+![](https://github-readme-activity-graph.vercel.app/graph?username=Noureslem&theme=tokyo-night&hide_border=true&area=true)
 
 <!--
 To get the animated snake below, add a GitHub Action to your profile repo
 (see github.com/Platane/snk) — it generates this SVG automatically on a schedule.
 -->
-![](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg)
+![](https://raw.githubusercontent.com/Noureslem/Noureslem/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
@@ -175,9 +175,9 @@ Open To:
 
 ## Connect
 
-[![Email](https://img.shields.io/badge/Email-your_email@example.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your_email@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-YOUR__NAME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
-[![GitHub](https://img.shields.io/badge/GitHub-YOUR__USERNAME-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![Email](https://img.shields.io/badge/Email-nourkhediri516%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nourkhediri516@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nour_Eslem_Khediri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nour-eslem-khediri-22932a291/)
+[![GitHub](https://img.shields.io/badge/GitHub-Noureslem-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Noureslem)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.vercel.app/)
 
 *Building at the intersection of software engineering, networks, and data.*
