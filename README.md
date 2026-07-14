@@ -17,15 +17,11 @@
 
 ## About
 
-I'm a **Software Engineering & Web Development student** at ESPRIT (École Supérieure Privée d'Ingénierie et de Technologies), Tunisia, working across full-stack development, networking infrastructure, and data science / machine learning.
+I'm a **Software Engineering & Web Development student** at ESPRIT , Tunisia, working across full-stack development, networking infrastructure, and data science / machine learning.
 
-My coursework and projects span building web applications with Symfony and modern frontend stacks, understanding networking fundamentals (OSI, IPv4, subnetting), and applying ML models (KNN, Decision Trees, Regression) to real datasets.
+My coursework and projects span building web applications with Symfony and modern frontend stacks, understanding networking fundamentals (OSI, IPv4, subnetting)
 
 I like turning dense technical material into clear, well-structured, visual explanations — which shows in how I document and build my own projects too.
-
-**Open to:** Internships in Software Engineering · Web Development · Data/ML roles
-
----
 
 ## Tech Stack
 
